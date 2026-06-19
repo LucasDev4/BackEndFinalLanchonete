@@ -8,9 +8,9 @@ public class Main {
         PedidoView view = new PedidoView();
         PedidoController controller = new PedidoController(view);
 
-        Produto hamburguer = new Produto(1, "X-Burger Artesanal", 22.00, 5); // 5 no estoque
-        Produto batata = new Produto(2, "Batata Frita G", 15.00, 2);        // 2 no estoque
-        Produto suco = new Produto(3, "Suco Natural de Laranja", 8.00, 10); // 10 no estoque
+        Produto hamburguer = new Produto(1, "X-Burger Artesanal", 22.00, 5);
+        Produto batata = new Produto(2, "Batata Frita G", 15.00, 2);
+        Produto suco = new Produto(3, "Suco Natural de Laranja", 8.00, 10);
 
         System.out.println("=== SISTEMA DE PEDIDOS INICIADO ===\n");
 
